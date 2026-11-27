@@ -1,0 +1,28 @@
+{
+  "ngram": {
+    "artifact": "narrative_ngram.json",
+    "size_bytes": 2972701,
+    "trained_at": "2026-10-11 10:43:44",
+    "corpus": "Project Gutenberg public-domain classics (8 books, see ml/download_datasets.py)",
+    "books": 8,
+    "sentences": 31549,
+    "order2_contexts": 36866,
+    "order1_contexts": 13145,
+    "heldout_tokens": 36333,
+    "heldout_perplexity_proxy": 141.35,
+    "train_seconds": 2.2
+  },
+  "genre_scorer": {
+    "artifact": "genre_scorer.json",
+    "size_bytes": 177414,
+    "trained_at": "2026-10-11 10:43:47",
+    "model": "softmax regression (multinomial logistic), NumPy vectorised",
+    "features": "bag-of-words, top 4000 tokens, log1p + L2 normalisation",
+    "windows": 6832,
+    "train_accuracy": 0.627,
+    "val_accuracy": 0.661,
+    "epochs": 80,
+    "learning_rate": 2.0,
+    "train_seconds": 3.15
+  }
+}

@@ -1,0 +1,19 @@
+# Secrets — never commit
+.env
+.env.local
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.egg-info/
+
+# Database (local data, not source code)
+data/*.db
+data/*.db-wal
+data/*.db-shm
+
+# Exports
+exports/

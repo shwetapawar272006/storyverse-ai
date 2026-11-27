@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  @apply bg-ink-950 text-parchment font-serif antialiased;
+  background-image:
+    radial-gradient(1200px 600px at 80% -10%, rgba(217, 164, 65, 0.07), transparent 60%),
+    radial-gradient(1000px 500px at 10% 110%, rgba(105, 78, 155, 0.12), transparent 60%);
+  background-attachment: fixed;
+}
+
+::selection {
+  background: rgba(217, 164, 65, 0.35);
+  color: #fff;
+}
+
+/* Elegant scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #141020;
+}
+::-webkit-scrollbar-thumb {
+  background: #322747;
+  border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #4a3a68;
+}
+
+/* Narrative prose */
+.story-prose {
+  @apply font-serif text-[1.08rem] leading-[1.85] text-parchment/90;
+}
+.story-prose p + p {
+  @apply mt-5;
+}
+.story-prose p:first-of-type::first-letter {
+  @apply font-display float-left mr-3 mt-1 text-6xl leading-none text-gold-400;
+}
+
+.card-surface {
+  @apply rounded-2xl border border-white/10 bg-ink-850/70 shadow-card backdrop-blur-sm;
+}
+
+.btn-gold {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-b from-gold-400 to-gold-600 px-5 py-2.5 font-display text-sm font-semibold text-ink-950 transition hover:brightness-110 focus:outline-none focus-visible:ring-2 focus-visible:ring-gold-300 disabled:cursor-not-allowed disabled:opacity-50;
+}
+
+.btn-ghost {
+  @apply inline-flex items-center justify-center gap-2 rounded-xl border border-white/15 bg-white/5 px-5 py-2.5 font-display text-sm text-parchment transition hover:bg-white/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-gold-300 disabled:cursor-not-allowed disabled:opacity-50;
+}
+
+.input-field {
+  @apply w-full rounded-xl border border-white/15 bg-ink-900/80 px-4 py-2.5 text-parchment placeholder:text-parchment/40 focus:border-gold-500/60 focus:outline-none focus:ring-1 focus:ring-gold-500/40;
+}
+
+.label-text {
+  @apply mb-1.5 block font-display text-sm font-medium text-parchment/80;
+}

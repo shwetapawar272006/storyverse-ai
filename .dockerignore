@@ -1,0 +1,8 @@
+backend/.venv
+frontend/node_modules
+backend/data
+backend/ml/artifacts
+**/__pycache__
+**/.pytest_cache
+frontend/dist
+.git
